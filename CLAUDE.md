@@ -1,4 +1,4 @@
-*Last updated: 2026-12-03 18:01 (UK)*
+*Last updated: 2026-12-03 22:06 (UK)*
 
 # CLAUDE.md — Limitless Portal Design
 
@@ -170,6 +170,7 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 | `diary` | Diary - the booking engine behind the Tumai products: a headless Go service with its own API, events and an embeddable widget; the Kseniia Portal and the practitioner phone app as its admin; Kseniia Brow Art the first tenant; Acuity replaced by a provider switch, acuity mode first and native mode at P4 (Jira: DIARY, DEC-001) |
 | `data-atlas` | Data Atlas - the ontology over datasets and their files: a model per workspace laid over Postgres (a datlas schema beside untouched data), facts and an overlay, one filter vocabulary on the Windows app, the web, the API and the CLI, files resolved through the NAS, S3 and Corpus; BuildSmart the first workspace; .NET 9, WPF, DevExpress 26.1 (Jira: DATLAS, DEC-001) |
 | `finance-portal-desktop` | Finance Portal Desktop - the Windows 11 desktop part of the Finance Portal, Lite first: a tray app that runs FPORTAL's skills and CLI on Fedor's click, collects invoices from mail through MailAtlas and holds a chat through Assembly's floor; .NET, WPF, DevExpress 26.1 (Jira: FPDESK, DEC-FPORTAL-022) |
+| `work-atlas-desktop` | Work Atlas Desktop - the Windows 11 desktop part of Work Atlas, Lite first: a window driven by words (a command bar, presets, a CLI) that reads a project's backlog from Work Atlas, prepares a block's cut through Assembly's floor and lands it in Waves, with the bank of cuts matched against Work Atlas; .NET, WPF, DevExpress 26.1 (Jira: WADESK, WATLAS DEC-034) |
 
 ### Programme Tier (tumai-programmes)
 
