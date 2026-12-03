@@ -1,4 +1,4 @@
-*Last updated: 2026-11-22 19:50 (UK)*
+*Last updated: 2026-12-03 18:01 (UK)*
 
 # CLAUDE.md — Limitless Portal Design
 
@@ -32,7 +32,7 @@ The Limitless Modus portal is developed across three dedicated repositories, eac
 
 | Resource | Location |
 |----------|----------|
-| Skills (130) | `../../tumai-hq/skills/` - [tumai-hq/skills](https://github.com/tumai-hq/skills) |
+| Skills (133) | `../../tumai-hq/skills/` - [tumai-hq/skills](https://github.com/tumai-hq/skills) |
 | API Credentials | `~/repos/tumai-hq/.mindatlas/credentials/.env` (local only) |
 | Shared Config | `~/repos/tumai-hq/.mindatlas/config/` |
 | Domain Config | `./config/domain.yaml` |
@@ -103,7 +103,7 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 |----------|--------|
 | **Documents** | pdf, pdf-form-filler, docx, pptx, pptx-to-pdf, xlsx, book-to-markdown, ch-accounts-to-markdown, report-to-markdown, note-to-pdf, note-to-word, export-images |
 | **Research** | article-reflection, source-digest, linkedin, twitter |
-| **Finance** | xero, xero-ap-invoice, rent-invoice, rent-invoice-approve, hmrc, tinytax, assembly-ledger, tumai-management-payroll-close, invoice-pdf, vat-invoice-request, fportal-prompt, n8n-ap-registry, edgematics-invoice, edgematics-agreement, cleaning-bill-ref, dfs-instalment |
+| **Finance** | xero, xero-ap-invoice, rent-invoice, rent-invoice-approve, hmrc, tinytax, assembly-ledger, tumai-management-payroll-close, invoice-pdf, vat-invoice-request, fportal-prompt, n8n-ap-registry, edgematics-invoice, edgematics-agreement, cleaning-bill-ref, dfs-instalment, healf-vat-invoice, revolut-fx-fee, tfl-travel-bill |
 | **Airtable** | airtable |
 | **Atlassian** | jira, atlassian-discovery, atlassian-goals, atlassian-projects |
 | **Confluence** | confluence-sync, confluence-scan, confluence-summarise, confluence-publisher, confluence-manager, confluence-pull, confluence-email-scan |
@@ -135,7 +135,7 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 | Repository | Purpose |
 |------------|---------|
 | `mind-atlas` | This repo - HEAD, research, MIND Jira planning home |
-| `skills` | Shared AI skills (130) |
+| `skills` | Shared AI skills (133) |
 | `business-hub` | Business operations |
 | `family-hub` | Personal/family life management |
 | `beauty-hub` | Kseniia's beauty business |
@@ -169,6 +169,7 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 | `device-capture` | Device Capture - stills, clips, live mirror and control from Android and iOS devices and emulators on Windows 11: adb, scrcpy and pymobiledevice3 as pinned child processes, the Host owning adb port 5037, Screen Capture as the filing layer; .NET 9, WPF, DevExpress 26.1 (Jira: DCAP, DEC-001) |
 | `diary` | Diary - the booking engine behind the Tumai products: a headless Go service with its own API, events and an embeddable widget; the Kseniia Portal and the practitioner phone app as its admin; Kseniia Brow Art the first tenant; Acuity replaced by a provider switch, acuity mode first and native mode at P4 (Jira: DIARY, DEC-001) |
 | `data-atlas` | Data Atlas - the ontology over datasets and their files: a model per workspace laid over Postgres (a datlas schema beside untouched data), facts and an overlay, one filter vocabulary on the Windows app, the web, the API and the CLI, files resolved through the NAS, S3 and Corpus; BuildSmart the first workspace; .NET 9, WPF, DevExpress 26.1 (Jira: DATLAS, DEC-001) |
+| `finance-portal-desktop` | Finance Portal Desktop - the Windows 11 desktop part of the Finance Portal, Lite first: a tray app that runs FPORTAL's skills and CLI on Fedor's click, collects invoices from mail through MailAtlas and holds a chat through Assembly's floor; .NET, WPF, DevExpress 26.1 (Jira: FPDESK, DEC-FPORTAL-022) |
 
 ### Programme Tier (tumai-programmes)
 
@@ -258,7 +259,9 @@ Build-and-run engineering - our own development tooling, Kubernetes platforms, A
 | `corpus-mobile` | Corpus Mobile - the phone edition of Corpus: the jobs the Host runs in phase 1, the sources in phase 2, never a folder or a file, over Corpus Relay the Host feeds; Android first (Kotlin, Compose), iOS later; CORPAPP when it has its own cadence (Jira: CORP, DEC-008) |
 | `vitals` | Vitals - the Windows desktop app that watches and keeps workstation health through long runs: kernel pools and pool tags, the token count and its rate, process churn by parent, the WSL VM, a local history, alerts and guarded actions on Fedor's word; never spawns a process to take a sample; .NET 9, WPF, DevExpress 26.1 (Jira: VITALS, DEC-001) |
 | `tumai-direct` | Tumai Direct - the install, update and removal channel for the Tumai Windows estate: the catalogue of our own desktop apps, CLIs, services and pinned binaries on every machine, GitHub Releases as the feed and never a build, installs on Fedor's word, winget last; the Windows sibling of Store Release; .NET 9, WPF, DevExpress 26.1 (Jira: DIRECT, DEC-001) |
-| `waves` | Waves - the run record of grouped Assembly runs (the branch runs: one folder per wave with its manifest, state and logs) and the home of the tool WAVES that will show the waves' readiness and status; main for code and docs, no code yet; planning in mind-atlas/jira/WAVE (Jira: WAVE, DEC-003) |
+| `waves` | Waves - the app that shows and conducts grouped Assembly runs: an independent Host, a window, Wave Lite, the CLI waves and Waves Relay, with the schema of a wave's record; .NET 9, WPF, DevExpress 26.1; the run record itself is waves-management; planning in mind-atlas/jira/WAVE (Jira: WAVE, DEC-004) |
+| `waves-mobile` | Wave Mobile - the phone edition of Waves: the waves, a wave's board, the Timeline, the Inbox, the Log, Cut blocks and the Host's standing with notifications, over Waves Relay the Host feeds; Android first (Kotlin, Compose), iOS later (Jira: WAVE, DEC-005) |
+| `waves-management` | Waves Management - the run record of waves: one folder per wave with its manifest, state and logs, the cut checklist and the templates; main takes the seat's push at every step, no code; the app is waves; planning in mind-atlas/jira/WAVEMGMT (Jira: WAVEMGMT, DEC-001) |
 
 ### Websites Tier (tumai-websites)
 
