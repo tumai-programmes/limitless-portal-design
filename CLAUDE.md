@@ -1,4 +1,4 @@
-*Last updated: 2026-12-03 22:06 (UK)*
+*Last updated: 2026-12-14 15:29 (UK)*
 
 # CLAUDE.md — Limitless Portal Design
 
@@ -32,7 +32,7 @@ The Limitless Modus portal is developed across three dedicated repositories, eac
 
 | Resource | Location |
 |----------|----------|
-| Skills (133) | `../../tumai-hq/skills/` - [tumai-hq/skills](https://github.com/tumai-hq/skills) |
+| Skills (134) | `../../tumai-hq/skills/` - [tumai-hq/skills](https://github.com/tumai-hq/skills) |
 | API Credentials | `~/repos/tumai-hq/.mindatlas/credentials/.env` (local only) |
 | Shared Config | `~/repos/tumai-hq/.mindatlas/config/` |
 | Domain Config | `./config/domain.yaml` |
@@ -103,7 +103,7 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 |----------|--------|
 | **Documents** | pdf, pdf-form-filler, docx, pptx, pptx-to-pdf, xlsx, book-to-markdown, ch-accounts-to-markdown, report-to-markdown, note-to-pdf, note-to-word, export-images |
 | **Research** | article-reflection, source-digest, linkedin, twitter |
-| **Finance** | xero, xero-ap-invoice, rent-invoice, rent-invoice-approve, hmrc, tinytax, assembly-ledger, tumai-management-payroll-close, invoice-pdf, vat-invoice-request, fportal-prompt, n8n-ap-registry, edgematics-invoice, edgematics-agreement, cleaning-bill-ref, dfs-instalment, healf-vat-invoice, revolut-fx-fee, tfl-travel-bill |
+| **Finance** | xero, xero-ap-invoice, rent-invoice, rent-invoice-approve, hmrc, tinytax, assembly-ledger, tumai-management-payroll-close, invoice-pdf, invoice-collect, vat-invoice-request, fportal-prompt, n8n-ap-registry, edgematics-invoice, edgematics-agreement, cleaning-bill-ref, dfs-instalment, healf-vat-invoice, revolut-fx-fee, tfl-travel-bill |
 | **Airtable** | airtable |
 | **Atlassian** | jira, atlassian-discovery, atlassian-goals, atlassian-projects |
 | **Confluence** | confluence-sync, confluence-scan, confluence-summarise, confluence-publisher, confluence-manager, confluence-pull, confluence-email-scan |
@@ -135,7 +135,7 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 | Repository | Purpose |
 |------------|---------|
 | `mind-atlas` | This repo - HEAD, research, MIND Jira planning home |
-| `skills` | Shared AI skills (133) |
+| `skills` | Shared AI skills (134) |
 | `business-hub` | Business operations |
 | `family-hub` | Personal/family life management |
 | `beauty-hub` | Kseniia's beauty business |
@@ -171,6 +171,8 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 | `data-atlas` | Data Atlas - the ontology over datasets and their files: a model per workspace laid over Postgres (a datlas schema beside untouched data), facts and an overlay, one filter vocabulary on the Windows app, the web, the API and the CLI, files resolved through the NAS, S3 and Corpus; BuildSmart the first workspace; .NET 9, WPF, DevExpress 26.1 (Jira: DATLAS, DEC-001) |
 | `finance-portal-desktop` | Finance Portal Desktop - the Windows 11 desktop part of the Finance Portal, Lite first: a tray app that runs FPORTAL's skills and CLI on Fedor's click, collects invoices from mail through MailAtlas and holds a chat through Assembly's floor; .NET, WPF, DevExpress 26.1 (Jira: FPDESK, DEC-FPORTAL-022) |
 | `work-atlas-desktop` | Work Atlas Desktop - the Windows 11 desktop part of Work Atlas, Lite first: a window driven by words (a command bar, presets, a CLI) that reads a project's backlog from Work Atlas, prepares a block's cut through Assembly's floor and lands it in Waves, with the bank of cuts matched against Work Atlas; .NET, WPF, DevExpress 26.1 (Jira: WADESK, WATLAS DEC-034) |
+| `question-bank` | Question Bank (internal name) - the web app over packs of questions: a bank, a set drawn for one business, a sitting answered on a phone, a readout, behind accounts; Go, Vue 3, PostgreSQL (Jira: QBANK, DEC-001) |
+| `contact-atlas` | Contact Atlas (internal name) - the CRM for service businesses with clients and appointments: a business's contacts at every stage, their conversations, the follow-up and the bookings, for many tenants, with the Kseniia Portal as its prototype; Go, Vue 3, PostgreSQL (Jira: CATLAS, DEC-001) |
 
 ### Programme Tier (tumai-programmes)
 
@@ -222,6 +224,7 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 | `kseniia-portal-desktop` | Kseniia Portal Desktop - the Windows 11 edition of the practitioner portal: WPF, DevExpress 26.1, Assembly's floor (the dock, documents and panes, named layouts) over the Go api as the only data path; two layers Core and Windows, no Host until the station; sign-in by the six-digit code through the api (Jira: KPDESK, KPORTAL DEC-033) |
 | `kseniia-academy-app` | Kseniia Academy App - native iOS and Android phone app for enrolled Academy students: sign-in, My courses, catalogue, lessons with handouts and audio; iPhone first (Jira: KACMOB, KAC DEC-003) |
 | `kseniia-academy-app-design` | Kseniia Academy App design assets - Figma exports, design notes, source screenshots (Jira: KACMOB) |
+| `beauty-blogs` | Beauty Blogs HEAD repo - the centre of the network of independent local and themed beauty guides (publisher Qoobo Media Group Ltd), apart from the Kseniia family: the naming rule and tiers, the domain records, the editorial and directory rules, the feed's sources and weekly intake, the template's record and the content contract; the sites release from tumai-websites (Jira: BEAUBLOGS, DEC-001) |
 
 ### Integrations Tier (tumai-integrations)
 
@@ -263,10 +266,11 @@ Build-and-run engineering - our own development tooling, Kubernetes platforms, A
 | `waves` | Waves - the app that shows and conducts grouped Assembly runs: an independent Host, a window, Wave Lite, the CLI waves and Waves Relay, with the schema of a wave's record; .NET 9, WPF, DevExpress 26.1; the run record itself is waves-management; planning in mind-atlas/jira/WAVE (Jira: WAVE, DEC-004) |
 | `waves-mobile` | Wave Mobile - the phone edition of Waves: the waves, a wave's board, the Timeline, the Inbox, the Log, Cut blocks and the Host's standing with notifications, over Waves Relay the Host feeds; Android first (Kotlin, Compose), iOS later (Jira: WAVE, DEC-005) |
 | `waves-management` | Waves Management - the run record of waves: one folder per wave with its manifest, state and logs, the cut checklist and the templates; main takes the seat's push at every step, no code; the app is waves; planning in mind-atlas/jira/WAVEMGMT (Jira: WAVEMGMT, DEC-001) |
+| `muster` | Muster - the roll call of a workstation's environment: every repo's Git standing (what lives only on this machine), a baseline per machine role checked against the machine, Leave and Arrive between two machines; a tray app and the CLI muster, reads by default and never commits; .NET 9, WPF, DevExpress 26.1 (Jira: MUSTER, DEC-001) |
 
 ### Websites Tier (tumai-websites)
 
-Standalone web presences - one repo per site, a static Nuxt 4 site served from `bcl-website-10` behind `bcl-haproxy-20` with its own certificate under Cloudflare Full (strict) (org created 2026-11-07 00:02 UK on the Team plan, one seat; registered MIND-153). A site that is part of a programme's product stays with its programme (Kseniia, Limitless, TUMFIN). Repo type `website`, named `<domain-with-dashes>-website`; one Jira key per site. First repos: the three sites of MIND-151 (`anaba-nl-website`, `stationroadclinic-co-uk-website` and `vasilyev-co-uk-website`, the last two transferred from tumai-programmes).
+Standalone web presences - one repo per site, a static Nuxt 4 site served from `bcl-website-10` behind `bcl-haproxy-20` with its own certificate under Cloudflare Full (strict) (org created 2026-11-07 00:02 UK on the Team plan, one seat; registered MIND-153). A site that is part of a programme's product stays with its programme (Kseniia, Limitless, TUMFIN). Repo type `website`, named `<domain-with-dashes>-website`; one Jira key per site. First repos: the three sites of MIND-151 (`anaba-nl-website`, `stationroadclinic-co-uk-website` and `vasilyev-co-uk-website`, the last two transferred from tumai-programmes). The sites of the Beauty Blogs network (`beautyinbucks-co-uk-website`, `beautyinberkshire-co-uk-website`) are standalone publications released from the centre BEAUBLOGS (`tumai-programmes/beauty-blogs`) and stay in this tier by decision (BEAUBLOGS DEC-001, point 7).
 
 | Repository | Purpose |
 |------------|---------|
@@ -275,8 +279,8 @@ Standalone web presences - one repo per site, a static Nuxt 4 site served from `
 | `fedor-cloud-website` | fedor.cloud - a one-page holder, static Nuxt on bcl-website-10 (Jira: FEDCLOUD) |
 | `fedor-expert-website` | fedor.expert - a one-page holder, static Nuxt on bcl-website-10 (Jira: FEDEXPERT) |
 | `tumai-cloud-website` | tumai.cloud - a one-page holder, static Nuxt on bcl-website-10 (Jira: TUMCLOUD) |
-| `beautyinberkshire-co-uk-website` | beautyinberkshire.co.uk - a one-page holder, static Nuxt on bcl-website-10 (Jira: BEAUBERKS) |
-| `beautyinbucks-co-uk-website` | beautyinbucks.co.uk - a one-page holder, static Nuxt on bcl-website-10 (Jira: BEAUBUCKS) |
+| `beautyinberkshire-co-uk-website` | beautyinberkshire.co.uk - Beauty in Berkshire, the second guide of the Beauty Blogs network, made from the pilot's template: a live noindex holder until its first release, static Nuxt on bcl-website-10 (Jira: BEAUBERKS; centre BEAUBLOGS) |
+| `beautyinbucks-co-uk-website` | beautyinbucks.co.uk - Beauty in Bucks, the pilot guide of the Beauty Blogs network: a live noindex holder until its first release (a magazine with a directory), static Nuxt on bcl-website-10 (Jira: BEAUBUCKS; centre BEAUBLOGS) |
 | `credo-group-co-uk-website` | credo-group.co.uk - a one-page holder, static Nuxt on bcl-website-10 (Jira: CREDOUK) |
 | `engecosystems-com-website` | engecosystems.com - a one-page holder, static Nuxt on bcl-website-10 (Jira: ENGECO) |
 | `net15-nl-website` | net15.nl - a one-page holder, static Nuxt on bcl-website-10 (Jira: NET15NL) |
@@ -285,6 +289,10 @@ Standalone web presences - one repo per site, a static Nuxt 4 site served from `
 | `tumai-com-hk` | tumai.com.hk - Tumai Procurement Service Asia Limited corporate site, off Tilda: Nuxt 4 static in website/, Docker on bcl-website-10, transferred from tumai-programmes 2026-11-07 (Jira: TUMHK) |
 | `qoobo-co-uk` | qoobo.co.uk - a one-page holding site off WordPress: Nuxt 4 static, Docker on bcl-website-10, transferred from tumai-programmes 2026-11-07 (Jira: QOOBOUK) |
 | `surefibre-com` | surefibre.com - Coming Soon holding page off WordPress and Tilda, Tilda rescue archive in _source/: Nuxt static, Docker on bcl-website-10, transferred from tumai-programmes 2026-11-07 (Jira: INTEG-116, DEC-INTEG-011) |
+| `tumai-dev-website` | tumai.dev - a one-page holder, static Nuxt on bcl-website-10 (Jira: TUMAIDEV) |
+| `tumai-online-website` | tumai.online - a one-page holder behind the redirect to tumai.co.uk until Fedor's word, static Nuxt on bcl-website-10 (Jira: TUMONLINE) |
+| `all-websites` | The shared repo of the Websites tier, not a site - the register of every site, the holder template with its renderer, shared design and content, runbooks (Jira: WEBSITES, DEC-001) |
+| `booksfortraders-co-uk-website` | booksfortraders.co.uk - a one-page holder, static Nuxt on bcl-website-10; the first site of the finance bookshop (Jira: BOOKFIN) |
 
 ### Legacy (pre-Claude Code workflow)
 
