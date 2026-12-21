@@ -1,4 +1,4 @@
-*Last updated: 2026-12-14 15:29 (UK)*
+*Last updated: 2026-12-21 21:20 (UK)*
 
 # CLAUDE.md — Limitless Portal Design
 
@@ -32,7 +32,7 @@ The Limitless Modus portal is developed across three dedicated repositories, eac
 
 | Resource | Location |
 |----------|----------|
-| Skills (134) | `../../tumai-hq/skills/` - [tumai-hq/skills](https://github.com/tumai-hq/skills) |
+| Skills (136) | `../../tumai-hq/skills/` - [tumai-hq/skills](https://github.com/tumai-hq/skills) |
 | API Credentials | `~/repos/tumai-hq/.mindatlas/credentials/.env` (local only) |
 | Shared Config | `~/repos/tumai-hq/.mindatlas/config/` |
 | Domain Config | `./config/domain.yaml` |
@@ -103,7 +103,7 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 |----------|--------|
 | **Documents** | pdf, pdf-form-filler, docx, pptx, pptx-to-pdf, xlsx, book-to-markdown, ch-accounts-to-markdown, report-to-markdown, note-to-pdf, note-to-word, export-images |
 | **Research** | article-reflection, source-digest, linkedin, twitter |
-| **Finance** | xero, xero-ap-invoice, rent-invoice, rent-invoice-approve, hmrc, tinytax, assembly-ledger, tumai-management-payroll-close, invoice-pdf, invoice-collect, vat-invoice-request, fportal-prompt, n8n-ap-registry, edgematics-invoice, edgematics-agreement, cleaning-bill-ref, dfs-instalment, healf-vat-invoice, revolut-fx-fee, tfl-travel-bill |
+| **Finance** | xero, xero-ap-invoice, rent-invoice, rent-invoice-approve, hmrc, tinytax, assembly-ledger, tumai-management-payroll-close, invoice-pdf, invoice-collect, vat-invoice-request, fportal-prompt, n8n-ap-registry, edgematics-invoice, edgematics-agreement, cleaning-bill-ref, dfs-instalment, healf-vat-invoice, restaurant-bill, revolut-fx-fee, tfl-travel-bill, three-topup-bill |
 | **Airtable** | airtable |
 | **Atlassian** | jira, atlassian-discovery, atlassian-goals, atlassian-projects |
 | **Confluence** | confluence-sync, confluence-scan, confluence-summarise, confluence-publisher, confluence-manager, confluence-pull, confluence-email-scan |
@@ -135,7 +135,7 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 | Repository | Purpose |
 |------------|---------|
 | `mind-atlas` | This repo - HEAD, research, MIND Jira planning home |
-| `skills` | Shared AI skills (134) |
+| `skills` | Shared AI skills (136) |
 | `business-hub` | Business operations |
 | `family-hub` | Personal/family life management |
 | `beauty-hub` | Kseniia's beauty business |
@@ -173,6 +173,7 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 | `work-atlas-desktop` | Work Atlas Desktop - the Windows 11 desktop part of Work Atlas, Lite first: a window driven by words (a command bar, presets, a CLI) that reads a project's backlog from Work Atlas, prepares a block's cut through Assembly's floor and lands it in Waves, with the bank of cuts matched against Work Atlas; .NET, WPF, DevExpress 26.1 (Jira: WADESK, WATLAS DEC-034) |
 | `question-bank` | Question Bank (internal name) - the web app over packs of questions: a bank, a set drawn for one business, a sitting answered on a phone, a readout, behind accounts; Go, Vue 3, PostgreSQL (Jira: QBANK, DEC-001) |
 | `contact-atlas` | Contact Atlas (internal name) - the CRM for service businesses with clients and appointments: a business's contacts at every stage, their conversations, the follow-up and the bookings, for many tenants, with the Kseniia Portal as its prototype; Go, Vue 3, PostgreSQL (Jira: CATLAS, DEC-001) |
+| `tumai-stream` | Tumai Stream - the video streaming service behind the Tumai products, on tumai.stream: masters in deep storage on the NAS, chunked adaptive renditions on a hot disk, an origin, our own player and embed, public playback first, then private access by short-lived signed tokens and protection against capture; Go, ffmpeg as a pinned child process (Jira: STREAM, DEC-001) |
 
 ### Programme Tier (tumai-programmes)
 
@@ -293,6 +294,8 @@ Standalone web presences - one repo per site, a static Nuxt 4 site served from `
 | `tumai-online-website` | tumai.online - a one-page holder behind the redirect to tumai.co.uk until Fedor's word, static Nuxt on bcl-website-10 (Jira: TUMONLINE) |
 | `all-websites` | The shared repo of the Websites tier, not a site - the register of every site, the holder template with its renderer, shared design and content, runbooks (Jira: WEBSITES, DEC-001) |
 | `booksfortraders-co-uk-website` | booksfortraders.co.uk - a one-page holder, static Nuxt on bcl-website-10; the first site of the finance bookshop (Jira: BOOKFIN) |
+| `tumai-stream-website` | tumai.stream - a one-page holder, static Nuxt on bcl-website-10; the landing page of Tumai Stream (Jira: TUMSTREAM) |
+| `tumai-tv-website` | tumai.tv - a one-page holder until Tumai TV's app replaces it, static Nuxt on bcl-website-10 (Jira: TUMTV) |
 
 ### Legacy (pre-Claude Code workflow)
 
