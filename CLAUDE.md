@@ -1,4 +1,4 @@
-*Last updated: 2026-12-21 21:20 (UK)*
+*Last updated: 2026-12-23 03:21 (UK)*
 
 # CLAUDE.md — Limitless Portal Design
 
@@ -174,6 +174,7 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 | `question-bank` | Question Bank (internal name) - the web app over packs of questions: a bank, a set drawn for one business, a sitting answered on a phone, a readout, behind accounts; Go, Vue 3, PostgreSQL (Jira: QBANK, DEC-001) |
 | `contact-atlas` | Contact Atlas (internal name) - the CRM for service businesses with clients and appointments: a business's contacts at every stage, their conversations, the follow-up and the bookings, for many tenants, with the Kseniia Portal as its prototype; Go, Vue 3, PostgreSQL (Jira: CATLAS, DEC-001) |
 | `tumai-stream` | Tumai Stream - the video streaming service behind the Tumai products, on tumai.stream: masters in deep storage on the NAS, chunked adaptive renditions on a hot disk, an origin, our own player and embed, public playback first, then private access by short-lived signed tokens and protection against capture; Go, ffmpeg as a pinned child process (Jira: STREAM, DEC-001) |
+| `tumai-tv` | Tumai TV - the viewer's side of Tumai Stream, on tumai.tv: videos, channels, playlists and favourites for a viewer, public and personal zones first; Nuxt on the server, a Go API, PostgreSQL; reads Tumai Stream's catalogue API and plays through its embed (Jira: STREAM, Epic STREAM-37, DEC-003, DEC-004) |
 
 ### Programme Tier (tumai-programmes)
 
@@ -226,6 +227,8 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 | `kseniia-academy-app` | Kseniia Academy App - native iOS and Android phone app for enrolled Academy students: sign-in, My courses, catalogue, lessons with handouts and audio; iPhone first (Jira: KACMOB, KAC DEC-003) |
 | `kseniia-academy-app-design` | Kseniia Academy App design assets - Figma exports, design notes, source screenshots (Jira: KACMOB) |
 | `beauty-blogs` | Beauty Blogs HEAD repo - the centre of the network of independent local and themed beauty guides (publisher Qoobo Media Group Ltd), apart from the Kseniia family: the naming rule and tiers, the domain records, the editorial and directory rules, the feed's sources and weekly intake, the template's record and the content contract; the sites release from tumai-websites (Jira: BEAUBLOGS, DEC-001) |
+| `beauty-blogs-desktop` | Beauty Blogs Desktop - the back office of the Beauty Blogs network as a Windows 11 app on Assembly's layering (Core, Host, Windows, CLI): the blogs at the portfolio level, a workspace a blog, a post's life from idea to readings, the AI through Assembly's floor; .NET, WPF, DevExpress 26.1 (Jira: BEAUDESK, BEAUBLOGS DEC-003) |
+| `beauty-blogs-editorial` | Beauty Blogs editorial record - the working words of every blog (ideas, leads, briefs, drafts, readers' findings), a folder a blog, written by the Beauty Blogs Desktop Host; main takes its pushes, no code, never published (Jira: BEAUDESK, BEAUBLOGS DEC-003) |
 
 ### Integrations Tier (tumai-integrations)
 
@@ -296,6 +299,16 @@ Standalone web presences - one repo per site, a static Nuxt 4 site served from `
 | `booksfortraders-co-uk-website` | booksfortraders.co.uk - a one-page holder, static Nuxt on bcl-website-10; the first site of the finance bookshop (Jira: BOOKFIN) |
 | `tumai-stream-website` | tumai.stream - a one-page holder, static Nuxt on bcl-website-10; the landing page of Tumai Stream (Jira: TUMSTREAM) |
 | `tumai-tv-website` | tumai.tv - a one-page holder until Tumai TV's app replaces it, static Nuxt on bcl-website-10 (Jira: TUMTV) |
+
+### Games Tier (tumai-games)
+
+The games we make, each game's own site, and tooling that games share (org created 2026-12-22 19:30 UTC; charter CGERBIL DEC-001, ratified 2026-12-22; registered MIND-207). Repo types `website` (a game's own site, named `<domain-with-dashes>-website` and built as a site of the Websites tier is: static Nuxt on `bcl-website-10`) and `game` (a game's own code, its stack named by that game's engine DEC). A game's site lives with its game in this org, not in `tumai-websites`. One Jira key per game, the site on the same board under the label `website`. A third repo type, `lab` (guides, notes per tool and practice projects that may never ship), was added by GAMESLAB DEC-001 on 2026-12-23 (registered MIND-208). A fourth, `programme` (a game programme's management repo: the brief, the characters and story, the brand, the business around the game, one note a platform; no code), was added by CGERBIL DEC-004 on 2026-12-23. First project: CyberGerbil (Jira: CGERBIL), a programme since DEC-004 with the management repo `cybergerbil`, the site `cybergerbil-com-website` and one game repo for every platform, `cybergerbil-game`, made after the engine DEC; second: Games Lab (Jira: GAMESLAB), the repo where the tier learns its tools.
+
+| Repository | Purpose |
+|------------|---------|
+| `cybergerbil-com-website` | cybergerbil.com - the site of the game CyberGerbil: the designed landing live since 2026-12-22, static Nuxt on bcl-website-10 (Jira: CGERBIL) |
+| `games-lab` | Games Lab - where the Games tier learns its tools by doing: guides, notes per tool and practice projects that may never ship; Blender, Unity and Unity Hub first; no game is made here (Jira: GAMESLAB, DEC-001) |
+| `cybergerbil` | CyberGerbil - the programme's management repo: the game's brief, the characters and story, the brand, the merchandising and store business, one note a platform; no code (Jira: CGERBIL, DEC-004) |
 
 ### Legacy (pre-Claude Code workflow)
 
