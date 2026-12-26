@@ -1,4 +1,4 @@
-*Last updated: 2026-12-26 19:52 (UK)*
+*Last updated: 2026-12-26 22:11 (UK)*
 
 # CLAUDE.md — Limitless Portal Design
 
@@ -176,6 +176,8 @@ Skills are loaded from `../../tumai-hq/skills/` ([tumai-hq/skills](https://githu
 | `tumai-stream` | Tumai Stream - the video streaming service behind the Tumai products, on tumai.stream: masters in deep storage on the NAS, chunked adaptive renditions on a hot disk, an origin, our own player and embed, public playback first, then private access by short-lived signed tokens and protection against capture; Go, ffmpeg as a pinned child process (Jira: STREAM, DEC-001) |
 | `tumai-tv` | Tumai TV - the viewer's side of Tumai Stream, on tumai.tv: videos, channels, playlists and favourites for a viewer, public and personal zones first; Nuxt on the server, a Go API, PostgreSQL; reads Tumai Stream's catalogue API and plays through its embed (Jira: STREAM, Epic STREAM-37, DEC-003, DEC-004) |
 | `content-factory` | Content Factory (internal name) - the Windows 11 desktop app where content of every kind (posts, pictures, video, articles) is planned, made, approved, published and measured, for many brands, with Beauty Blogs Desktop as its prototype; the AI through Assembly's floor; .NET, WPF, DevExpress 26.1 (Jira: CONFAC, DEC-001) |
+| `tumai-shop` | Tumai Shop - the engine behind each brand's own shop, a service module on tumai.shop: a tenant's catalogue as data, stock that is one, a number or unlimited, the hold from the moment a checkout opens, the order and its fulfilment; never the storefront or the seller, payment through Money; Go, PostgreSQL (Jira: SHOP, DEC-001) |
+| `money` | Money (a working name) - the service module that asks Stripe to collect a payment for a tenant on the tenant's own account, hears what happened and tells the product that asked: a payment request and its states, a tenant's connection as sealed rows, signed events; never holds, moves or receives money; Go, PostgreSQL (Jira: MONEY, DEC-001) |
 
 ### Programme Tier (tumai-programmes)
 
@@ -324,8 +326,8 @@ The games we make, each game's own site, and tooling that games share (org creat
 
 ### Legacy (pre-Claude Code workflow)
 
-- `fedorgithub/cheetah-document-analysis` - Cheetah FTTH programme. Migration to `tumai-programmes` pending; delivery takes priority.
-- `fedorgithub/cf-cheetah-migration-sql` - already a separate repo.
+- `FedorVasilyev/cheetah-document-analysis` (local folder `repos/fedorgithub/`; the account was named `fedorgithub` until 2026-12-26, MIND-220) - Cheetah FTTH programme. Migration to `tumai-programmes` pending; delivery takes priority.
+- `FedorVasilyev/cf-cheetah-migration-sql` (local folder `repos/fedorgithub/`) - already a separate repo.
 - `qoobo`, `tumaicoding` - to be reviewed over time.
 
 > **Note:** `web-portal` and `frontend-shared` have been retired. See `it-hub` for frontend patterns and component references.
